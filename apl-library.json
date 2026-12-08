@@ -1,0 +1,20 @@
+{
+  "name": "qmllib",
+  "package": "qmllib",
+  "version": "1.0.0",
+  "title": "مكتبة qmllib — مكتبة qmllib للغة APL للغة APL",
+  "description": "مكتبة qmllib للغة APL. كلمات عربية للغة APL تلف حزمة qmllib.",
+  "entry": "qmllib_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "qmllib"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "qmllib"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-qmllib"
+}
