@@ -3,7 +3,7 @@
  "package": "qmllib",
  "version": "1.0.0",
  "title": "مكتبة qmllib للغة APL",
- "description": "مكتبة qmllib للغة APL. كلمات عربية للغة APL تلف حزمة qmllib.",
+ "description": "تمثيل الجزيئات والمواد للتعلّم الآلي بأسماء عربية: النوى والمسافات.",
  "entry": "qmllib_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
